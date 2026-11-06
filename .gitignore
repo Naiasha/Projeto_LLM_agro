@@ -1,0 +1,14 @@
+# Configurações de segurança e ambiente
+.env
+
+# Ambientes virtuais Python
+venv/
+env/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Configurações do VS Code
+.vscode/
