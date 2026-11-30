@@ -1,14 +1,22 @@
-# Configurações de segurança e ambiente
+# Credenciais e variáveis locais
 .env
+.env.local
+.env.*.local
 
-# Ambientes virtuais Python
+# Logs locais de execução
+logs/
+*.log
+
+# Ambientes virtuais
 venv/
-env/
 .venv/
+env/
 
-# Cache do Python
+# Cache e artefatos Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
-# Configurações do VS Code
+# Configurações locais de IDE
 .vscode/
+.idea/
